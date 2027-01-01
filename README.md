@@ -5,7 +5,7 @@
 ## 🚀 About Me
 
 🎓 **B.Tech CSE (AI & ML)** — VIT-AP University  
-📊 **CGPA: 8.71 / 10**  
+📊 **CGPA: 8.77 / 10**  
 🧠 Passionate about **Artificial Intelligence, ML, DL & RL models**
 
 ### 🔭 Currently Focused On
